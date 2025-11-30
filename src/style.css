@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+*{
+  font-family:'IBM Plex Sans', sans-serif;
+}
+
+@theme {
+  --color-grey: #8d959d;
+  --color-newgreen: #00d47e;
+  --color-newblack: #1e1e1e;
+  --color-newwhite: #f2f4f4;
+}
